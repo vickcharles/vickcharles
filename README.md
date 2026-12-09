@@ -1,4 +1,2 @@
-
-
-🌐 **Website:** [vickcharles.com](https://vickcharles.com)
+[vickcharles.com](https://vickcharles.com)
 
